@@ -9,15 +9,15 @@
     "pi-package",
     "schedule"
   ],
-  "homepage": "https://github.com/howarewoo/pi-schedule#readme",
+  "homepage": "https://github.com/woostack-labs/pi-schedule#readme",
   "bugs": {
-    "url": "https://github.com/howarewoo/pi-schedule/issues"
+    "url": "https://github.com/woostack-labs/pi-schedule/issues"
   },
   "license": "MIT",
   "author": "Adam Woo",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/howarewoo/pi-schedule.git"
+    "url": "git+https://github.com/woostack-labs/pi-schedule.git"
   },
   "files": [
     "index.ts",
