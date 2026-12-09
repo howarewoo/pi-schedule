@@ -33,7 +33,7 @@ Actively maintained, with releases below 1.0 (the npm badge shows the current ve
 pi install npm:@howarewoo/pi-schedule
 ```
 
-To install from Git instead, run `pi install git:github.com/howarewoo/pi-schedule`. Register only one source, or Pi loads the extension twice.
+To install from Git instead, run `pi install git:github.com/woostack-labs/pi-schedule`. Register only one source, or Pi loads the extension twice.
 
 Restart Pi, then run `/schedule`. If it replies `No scheduled jobs.`, the extension is loaded. See [installation and updates](docs/installation.md) for pinned versions and rollback.
 

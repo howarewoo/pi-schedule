@@ -40,12 +40,12 @@ performed by the local scripts or by any pull request.
    assume the first tag-triggered run can create a new npm package without account setup.
 4. In **`@howarewoo/pi-schedule` → Settings → Trusted publishing**, add GitHub Actions with:
 
-   | Field                | Value         |
-   | -------------------- | ------------- |
-   | Organization or user | `howarewoo`   |
-   | Repository           | `pi-schedule` |
-   | Workflow filename    | `release.yml` |
-   | Environment name     | `npm`         |
+   | Field                | Value           |
+   | -------------------- | --------------- |
+   | Organization or user | `woostack-labs` |
+   | Repository           | `pi-schedule`   |
+   | Workflow filename    | `release.yml`   |
+   | Environment name     | `npm`           |
 
    Permit direct `npm publish` if npm presents an allowed-actions selector. The workflow uses
    GitHub-hosted runners and `id-token: write`; no `NPM_TOKEN` secret is needed. Use npm
